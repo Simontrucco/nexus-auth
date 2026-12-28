@@ -1,0 +1,125 @@
+.estructura-autenticacion {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  color-scheme: dark;
+}
+
+.estructura-autenticacion__encabezado,
+.estructura-autenticacion__cabecera,
+.estructura-autenticacion__contenido,
+.estructura-autenticacion__pie {
+  position: relative;
+  z-index: 1;
+}
+
+.estructura-autenticacion__encabezado,
+.estructura-autenticacion__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+
+  min-height: 64px;
+  padding: 18px clamp(20px, 4vw, 48px);
+}
+
+.marca,
+.marca-nexus {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--color-texto);
+  user-select: none;
+}
+
+.marca span,
+.marca-nexus span {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+}
+
+.estructura-autenticacion__identificador {
+  color: var(--color-texto-secundario);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.estructura-autenticacion__contenido {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  padding: 20px 24px;
+}
+
+.estructura-autenticacion__pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  min-height: 48px;
+  padding: 14px clamp(20px, 4vw, 48px);
+
+  color: var(--color-texto-secundario);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .estructura-autenticacion__encabezado,
+  .estructura-autenticacion__cabecera {
+    min-height: 54px;
+    padding: 14px 20px;
+  }
+
+  .estructura-autenticacion__contenido {
+    padding: 16px;
+  }
+
+  .estructura-autenticacion__identificador {
+    display: none;
+  }
+
+  .estructura-autenticacion__pie {
+    justify-content: center;
+    padding: 12px 16px;
+    text-align: center;
+  }
+}
+
+@media (max-height: 760px) {
+  .estructura-autenticacion__encabezado,
+  .estructura-autenticacion__cabecera {
+    min-height: 48px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .estructura-autenticacion__contenido {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .estructura-autenticacion__pie {
+    min-height: 36px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}

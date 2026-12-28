@@ -1,0 +1,48 @@
+.fondo-interactivo {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 80%,
+      rgb(72 105 143 / 35%) 0%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse at 85% 15%,
+      rgb(100 133 165 / 20%) 0%,
+      transparent 55%
+    ),
+    #151d2a;
+}
+
+.fondo-interactivo .micro-slats {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.fondo-interactivo canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fondo-interactivo__capa {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: radial-gradient(
+    ellipse at center,
+    rgb(8 11 18 / 0%) 0%,
+    rgb(8 11 18 / 5%) 60%,
+    rgb(8 11 18 / 20%) 100%
+  );
+}

@@ -1,0 +1,286 @@
+.formulario-autenticacion {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.campo-autenticacion {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.campo-autenticacion label {
+  color: #c7d3e0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.entrada-autenticacion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+  padding: 0 15px;
+  border: 1px solid rgba(167, 192, 219, 0.17);
+  border-radius: 8px;
+  background: rgba(5, 11, 20, 0.48);
+  color: #8298ae;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background 180ms ease;
+}
+
+.entrada-autenticacion:focus-within {
+  border-color: rgba(177, 211, 244, 0.65);
+  background: rgba(12, 21, 33, 0.8);
+  box-shadow: 0 0 0 3px rgba(155, 193, 231, 0.08);
+}
+
+.entrada-autenticacion > svg {
+  flex-shrink: 0;
+}
+
+.entrada-autenticacion input {
+  width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #edf3fa;
+  font: inherit;
+  font-size: 14px;
+}
+
+.entrada-autenticacion input::placeholder {
+  color: #8291a3;
+  opacity: 1;
+}
+
+.entrada-autenticacion input:disabled {
+  opacity: 0.6;
+}
+
+.boton-visibilidad {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 30px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #8298ae;
+  cursor: pointer;
+}
+
+.boton-visibilidad:hover {
+  color: #edf3fa;
+}
+
+.boton-visibilidad:focus-visible,
+.alternativa-autenticacion button:focus-visible,
+.boton-autenticacion:focus-visible {
+  outline: 2px solid #b6d6f4;
+  outline-offset: 4px;
+}
+
+.seguridad-contrasena {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 3px;
+}
+
+.medidor-contrasena {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.medidor-contrasena span {
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(175, 194, 217, 0.14);
+  transition: background 180ms ease;
+}
+
+.medidor-contrasena .nivel-1 {
+  background: #e58282;
+}
+
+.medidor-contrasena .nivel-2 {
+  background: #d9ac70;
+}
+
+.medidor-contrasena .nivel-3 {
+  background: #91b9d8;
+}
+
+.medidor-contrasena .nivel-4 {
+  background: #80c9a5;
+}
+
+.detalle-contrasena {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #a2b0c0;
+  font-size: 11px;
+}
+
+.boton-autenticacion {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 53px;
+  padding: 0 19px;
+  overflow: hidden;
+  border: 1px solid rgba(235, 246, 255, 0.5);
+  border-radius: 8px;
+  background: linear-gradient(
+    110deg,
+    #dce8f3,
+    #a9c0d7
+  );
+  color: #142231;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition:
+    box-shadow 200ms ease,
+    transform 200ms ease,
+    filter 200ms ease;
+}
+
+.boton-autenticacion:not(:disabled):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 6px 25px rgba(166, 204, 239, 0.2);
+}
+
+.boton-autenticacion:not(:disabled):active {
+  transform: translateY(0);
+}
+
+.formulario-autenticacion button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.indicador-carga {
+  animation: girar-indicador 850ms linear infinite;
+}
+
+@keyframes girar-indicador {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.aviso-autenticacion {
+  padding: 13px 14px;
+  border: 1px solid;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aviso-error {
+  border-color: rgba(244, 125, 125, 0.25);
+  background: rgba(155, 49, 49, 0.12);
+  color: #f5b4b4;
+}
+
+.aviso-exito {
+  border-color: rgba(128, 201, 165, 0.25);
+  background: rgba(44, 130, 85, 0.12);
+  color: #a6dfc2;
+}
+
+.separador-autenticacion {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.separador-autenticacion span {
+  flex: 1;
+  height: 1px;
+  background: rgba(173, 198, 224, 0.13);
+}
+
+.separador-autenticacion small {
+  color: #93a4b7;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+}
+
+.alternativa-autenticacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #a0afbf;
+}
+
+.alternativa-autenticacion button {
+  padding: 3px;
+  border: 0;
+  background: transparent;
+  color: #c9e1f8;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.alternativa-autenticacion button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.pie-seguridad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #93a4b7;
+  font-size: 10px;
+  letter-spacing: 0.025em;
+}
+
+@media (max-width: 480px) {
+  .formulario-autenticacion {
+    gap: 19px;
+    margin-top: 24px;
+  }
+
+  .entrada-autenticacion {
+    padding: 0 12px;
+  }
+
+  .entrada-autenticacion input {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .formulario-autenticacion *,
+  .formulario-autenticacion *::before,
+  .formulario-autenticacion *::after {
+    animation: none;
+    transition: none;
+  }
+}

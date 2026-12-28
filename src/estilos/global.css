@@ -1,0 +1,84 @@
+
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+
+  color: #f1f5f9;
+  background-color: #120f17;
+  color-scheme: dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --color-fondo: #120f17;
+  --color-superficie: #17212e;
+  --color-texto: #f1f5f9;
+  --color-texto-secundario: #9caabd;
+  --color-acento: #c1d8ef;
+  --color-borde: rgb(193 216 239 / 18%);
+  --color-error: #fca5a5;
+  --color-exito: #86efac;
+
+  --radio-campo: 8px;
+  --radio-panel: 16px;
+  --transicion: 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: var(--color-acento);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-acento);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: var(--color-fondo);
+  background-color: var(--color-acento);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

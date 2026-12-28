@@ -1,0 +1,77 @@
+.boton-regresar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  width: 100%;
+  min-height: 38px;
+  padding: 8px;
+
+  border: 0;
+  border-radius: 6px;
+
+  background: transparent;
+  color: #a6bcd2;
+
+  font: inherit;
+  font-size: 12px;
+
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.boton-regresar:hover:not(:disabled) {
+  color: #edf3fa;
+}
+
+.boton-regresar:focus-visible {
+  outline: 2px solid #b6d6f4;
+  outline-offset: 3px;
+}
+
+.boton-regresar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.enlace-recuperacion {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 16px;
+}
+
+.enlace-recuperacion button {
+  padding: 8px;
+
+  border: 0;
+  border-radius: 5px;
+
+  background: transparent;
+  color: #a6bcd2;
+
+  font: inherit;
+  font-size: 12px;
+
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.enlace-recuperacion button:hover {
+  color: #edf3fa;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.enlace-recuperacion button:focus-visible {
+  outline: 2px solid #b6d6f4;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boton-regresar,
+  .enlace-recuperacion button {
+    transition: none;
+  }
+}
